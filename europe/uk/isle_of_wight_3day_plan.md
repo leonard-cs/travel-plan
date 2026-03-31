@@ -1,7 +1,7 @@
 # Isle of Wight 3-Day Travel Plan
 
-**Base:** Royal Hotel, Isle of Wight\
-**Travel Method:** Bus (Southern Vectis network)\
+**Base:** The Royal Hotel\
+**Travel Method:** Bus\
 **Departure:** Boat from Ryde Pier at 16:30 on Day 3
 
 ---
